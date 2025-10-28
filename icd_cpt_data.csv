@@ -1,0 +1,6 @@
+Symptom,ICD10_Code,ICD10_Desc,CPT_Code,CPT_Desc,DRG_Code,DRG_Desc,Insurance_Type,Estimated_Cost
+chest pain,I20,Angina,93000,ECG,291,Heart failure & shock,Medicare,$450-$800
+shortness of breath,R06.02,Shortness of breath,71020,Chest X-ray,292,Heart failure w/ MCC,Commercial,$1200-$2500
+headache,R51,Headache,70450,CT Head,870,Nervous system disorder w/ MCC,Uninsured,$4000-$7500
+dizziness,R42,Dizziness and giddiness,85025,CBC,871,Nervous system disorder w/o MCC,Medicare,$500-$1000
+fatigue,R53.83,Other fatigue,99214,Office Visit,945,Other disorders w/o complications,Commercial,$1000-$2000

@@ -1,0 +1,6 @@
+streamlit
+pyngrok
+pandas
+transformers
+torch
+scikit-learn
